@@ -5,9 +5,7 @@ class Solution:
         while i<=numRows:
             if i == 1:
                 res.append([1])
-            elif i == 2:
-                res.append([1,1])
-            elif i>=3:
+            elif i>=2:
                 niu = [0]*i
                 niu[0] = res[-1][0]
                 niu[-1] = res[-1][-1]
